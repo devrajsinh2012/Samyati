@@ -1,0 +1,309 @@
+/* ─── Dashboard Page ────────────────────────────────────────────────────────── */
+.dashboard-page {
+  padding: 30px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  min-height: 80vh;
+}
+
+/* Hero */
+.dashboard-hero {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  border: 1px solid rgba(0, 212, 255, 0.15);
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-bottom: 28px;
+}
+
+.dashboard-hero h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+  color: #e0e6ef;
+}
+
+.dashboard-hero p {
+  margin: 0 0 8px;
+  color: #6b8fa8;
+  font-size: 14px;
+}
+
+.dashboard-hero__avatar img,
+.avatar-placeholder {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 3px solid rgba(0, 212, 255, 0.4);
+  object-fit: cover;
+}
+
+.avatar-placeholder {
+  background: linear-gradient(135deg, #00d4ff, #0099bb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.role-badge {
+  background: rgba(0, 212, 255, 0.1);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  color: #00d4ff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Stats */
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+.stat-card {
+  background: #1a1a2e;
+  border: 1px solid rgba(0, 212, 255, 0.12);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: border-color 0.2s;
+}
+
+.stat-card:hover { border-color: rgba(0, 212, 255, 0.35); }
+
+.stat-card__icon { font-size: 28px; margin-bottom: 8px; }
+.stat-card__value { font-size: 28px; font-weight: 700; color: #00d4ff; margin-bottom: 4px; }
+.stat-card__label { font-size: 12px; color: #6b8fa8; }
+
+/* Quick links */
+.dashboard-quicklinks {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.quicklink {
+  text-decoration: none;
+  background: #1a1a2e;
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  color: #e0e6ef;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.quicklink:hover { border-color: #00d4ff; color: #00d4ff; }
+.quicklink--highlight {
+  background: linear-gradient(135deg, #00d4ff22, #0099bb22);
+  border-color: rgba(0, 212, 255, 0.4);
+  color: #00d4ff;
+}
+
+/* Dashboard section */
+.dashboard-section h2 {
+  font-size: 20px;
+  color: #e0e6ef;
+  margin: 0 0 16px;
+}
+
+/* Tabs */
+.booking-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.booking-tab {
+  background: transparent;
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  color: #6b8fa8;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.booking-tab.active,
+.booking-tab:hover {
+  background: rgba(0, 212, 255, 0.1);
+  border-color: #00d4ff;
+  color: #00d4ff;
+}
+
+/* Bookings grid */
+.bookings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+/* Booking card */
+.booking-card {
+  background: #1a1a2e;
+  border: 1px solid rgba(0, 212, 255, 0.12);
+  border-radius: 12px;
+  padding: 20px;
+  transition: border-color 0.2s;
+}
+
+.booking-card:hover { border-color: rgba(0, 212, 255, 0.3); }
+
+.booking-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  gap: 8px;
+}
+
+.booking-card__header h4 {
+  margin: 0;
+  font-size: 16px;
+  color: #e0e6ef;
+  font-weight: 600;
+}
+
+.booking-status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.booking-card__details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.booking-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.booking-detail span {
+  font-size: 11px;
+  color: #6b8fa8;
+}
+
+.booking-detail strong {
+  font-size: 13px;
+  color: #cbd5e0;
+}
+
+.ticket-code {
+  font-family: monospace;
+  font-size: 12px !important;
+  color: #00d4ff !important;
+  letter-spacing: 0.05em;
+}
+
+.btn-cancel-booking {
+  background: transparent;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #ef4444;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  width: 100%;
+  transition: all 0.2s;
+}
+
+.btn-cancel-booking:hover {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+/* States */
+.loading-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #6b8fa8;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(0, 212, 255, 0.2);
+  border-top-color: #00d4ff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 16px;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.empty-bookings {
+  text-align: center;
+  padding: 60px 20px;
+  color: #6b8fa8;
+}
+
+.empty-bookings p { font-size: 18px; margin-bottom: 16px; }
+
+.dashboard-empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: #6b8fa8;
+}
+
+.dashboard-empty h2 { margin-bottom: 20px; color: #e0e6ef; }
+
+.btn-primary {
+  display: inline-block;
+  text-decoration: none;
+  background: linear-gradient(135deg, #00d4ff, #0099bb);
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-primary:hover { opacity: 0.9; }
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.pagination button {
+  background: #1a1a2e;
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  color: #e0e6ef;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.pagination button:hover:not(:disabled) { border-color: #00d4ff; color: #00d4ff; }
+.pagination button:disabled { opacity: 0.4; cursor: not-allowed; }
+.pagination span { color: #6b8fa8; font-size: 14px; }

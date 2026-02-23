@@ -343,8 +343,6 @@ All API endpoints are prefixed with `/api/v1`.
 ## Author
 
 **Devrajsinh Gohil**
-GitHub: [@devrajsinh2012](https://github.com/devrajsinh2012)
-Email: djgohil2012@gmail.com
 
 ---
 
